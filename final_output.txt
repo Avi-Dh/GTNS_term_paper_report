@@ -1,0 +1,288 @@
+Output used for term paper report
+
+-----
+
+All done. Results in ./results/
+(.venv) term_paper/term_paper_code : python experiment3.py \
+  --facebook facebook_combined.txt \
+  --email email-Eu-core.txt \
+  --email_labels email-Eu-core-department-labels.txt \
+  --sample 1000
+======================================================================
+  The Limits of Influence: Hub Seeding & Weak Ties
+  Experiment Runner
+======================================================================
+
+[1] Building Synthetic Graphs  (n=200 each)
+
+[1b] Loading Facebook Ego Network
+  --sample: subgraph n=732, m=5333
+
+[1c] Loading Email EU Core
+
+[2] Graph Statistics
+  Erdos-Renyi: n=200, m=237, mean_deg=2.37, max_deg=6, clustering=0.0038, modularity_Q=0.6894, communities=29
+  Watts-Strogatz: n=200, m=600, mean_deg=6.00, max_deg=8, clustering=0.4379, modularity_Q=0.7385, communities=11
+  Barabasi-Albert: n=200, m=591, mean_deg=5.91, max_deg=41, clustering=0.1023, modularity_Q=0.3699, communities=9
+  SBM: n=200, m=635, mean_deg=6.35, max_deg=11, clustering=0.1420, modularity_Q=0.7311, communities=6
+  Facebook: n=732, m=5333, mean_deg=14.57, max_deg=92, clustering=0.5229, modularity_Q=0.8011, communities=17
+  Email-EU: n=986, m=16064, mean_deg=32.58, max_deg=345, clustering=0.4071, modularity_Q=0.4111, communities=8
+  Saved: results/tables/graph_stats.csv
+
+[3] Experiment 1 — Synthetic Graphs  q = [np.float64(0.1), np.float64(0.15), np.float64(0.2), np.float64(0.25), np.float64(0.3), np.float64(0.35), np.float64(0.4), np.float64(0.45), np.float64(0.5)]
+
+  [Exp1] Graph: Erdos-Renyi
+    q=0.10, strategy=Random      : mean adoption=0.9046
+    q=0.10, strategy=Degree      : mean adoption=0.8800
+    q=0.10, strategy=Betweenness : mean adoption=0.8800
+    q=0.10, strategy=Community   : mean adoption=0.8800
+    q=0.15, strategy=Random      : mean adoption=0.9046
+    q=0.15, strategy=Degree      : mean adoption=0.8800
+    q=0.15, strategy=Betweenness : mean adoption=0.8800
+    q=0.15, strategy=Community   : mean adoption=0.8800
+    q=0.20, strategy=Random      : mean adoption=0.9046
+    q=0.20, strategy=Degree      : mean adoption=0.8800
+    q=0.20, strategy=Betweenness : mean adoption=0.8800
+    q=0.20, strategy=Community   : mean adoption=0.8800
+    q=0.25, strategy=Random      : mean adoption=0.9046
+    q=0.25, strategy=Degree      : mean adoption=0.8800
+    q=0.25, strategy=Betweenness : mean adoption=0.8800
+    q=0.25, strategy=Community   : mean adoption=0.8800
+    q=0.30, strategy=Random      : mean adoption=0.8826
+    q=0.30, strategy=Degree      : mean adoption=0.8800
+    q=0.30, strategy=Betweenness : mean adoption=0.8300
+    q=0.30, strategy=Community   : mean adoption=0.8800
+    q=0.35, strategy=Random      : mean adoption=0.3083
+    q=0.35, strategy=Degree      : mean adoption=0.5800
+    q=0.35, strategy=Betweenness : mean adoption=0.4900
+    q=0.35, strategy=Community   : mean adoption=0.3900
+    q=0.40, strategy=Random      : mean adoption=0.3083
+    q=0.40, strategy=Degree      : mean adoption=0.5800
+    q=0.40, strategy=Betweenness : mean adoption=0.4900
+    q=0.40, strategy=Community   : mean adoption=0.3900
+    q=0.45, strategy=Random      : mean adoption=0.2405
+    q=0.45, strategy=Degree      : mean adoption=0.5800
+    q=0.45, strategy=Betweenness : mean adoption=0.3950
+    q=0.45, strategy=Community   : mean adoption=0.3550
+    q=0.50, strategy=Random      : mean adoption=0.2405
+    q=0.50, strategy=Degree      : mean adoption=0.5800
+    q=0.50, strategy=Betweenness : mean adoption=0.3950
+    q=0.50, strategy=Community   : mean adoption=0.3550
+
+  [Exp1] Graph: Watts-Strogatz
+    q=0.10, strategy=Random      : mean adoption=1.0000
+    q=0.10, strategy=Degree      : mean adoption=1.0000
+    q=0.10, strategy=Betweenness : mean adoption=1.0000
+    q=0.10, strategy=Community   : mean adoption=1.0000
+    q=0.15, strategy=Random      : mean adoption=1.0000
+    q=0.15, strategy=Degree      : mean adoption=1.0000
+    q=0.15, strategy=Betweenness : mean adoption=1.0000
+    q=0.15, strategy=Community   : mean adoption=1.0000
+    q=0.20, strategy=Random      : mean adoption=1.0000
+    q=0.20, strategy=Degree      : mean adoption=1.0000
+    q=0.20, strategy=Betweenness : mean adoption=1.0000
+    q=0.20, strategy=Community   : mean adoption=1.0000
+    q=0.25, strategy=Random      : mean adoption=1.0000
+    q=0.25, strategy=Degree      : mean adoption=1.0000
+    q=0.25, strategy=Betweenness : mean adoption=1.0000
+    q=0.25, strategy=Community   : mean adoption=1.0000
+    q=0.30, strategy=Random      : mean adoption=1.0000
+    q=0.30, strategy=Degree      : mean adoption=1.0000
+    q=0.30, strategy=Betweenness : mean adoption=1.0000
+    q=0.30, strategy=Community   : mean adoption=1.0000
+    q=0.35, strategy=Random      : mean adoption=0.7558
+    q=0.35, strategy=Degree      : mean adoption=1.0000
+    q=0.35, strategy=Betweenness : mean adoption=1.0000
+    q=0.35, strategy=Community   : mean adoption=0.7000
+    q=0.40, strategy=Random      : mean adoption=0.7034
+    q=0.40, strategy=Degree      : mean adoption=1.0000
+    q=0.40, strategy=Betweenness : mean adoption=1.0000
+    q=0.40, strategy=Community   : mean adoption=0.7000
+    q=0.45, strategy=Random      : mean adoption=0.1516
+    q=0.45, strategy=Degree      : mean adoption=0.3050
+    q=0.45, strategy=Betweenness : mean adoption=0.1200
+    q=0.45, strategy=Community   : mean adoption=0.1850
+    q=0.50, strategy=Random      : mean adoption=0.1516
+    q=0.50, strategy=Degree      : mean adoption=0.3050
+    q=0.50, strategy=Betweenness : mean adoption=0.1200
+    q=0.50, strategy=Community   : mean adoption=0.1850
+
+  [Exp1] Graph: Barabasi-Albert
+    q=0.10, strategy=Random      : mean adoption=1.0000
+    q=0.10, strategy=Degree      : mean adoption=1.0000
+    q=0.10, strategy=Betweenness : mean adoption=1.0000
+    q=0.10, strategy=Community   : mean adoption=1.0000
+    q=0.15, strategy=Random      : mean adoption=1.0000
+    q=0.15, strategy=Degree      : mean adoption=1.0000
+    q=0.15, strategy=Betweenness : mean adoption=1.0000
+    q=0.15, strategy=Community   : mean adoption=1.0000
+    q=0.20, strategy=Random      : mean adoption=1.0000
+    q=0.20, strategy=Degree      : mean adoption=1.0000
+    q=0.20, strategy=Betweenness : mean adoption=1.0000
+    q=0.20, strategy=Community   : mean adoption=1.0000
+    q=0.25, strategy=Random      : mean adoption=1.0000
+    q=0.25, strategy=Degree      : mean adoption=1.0000
+    q=0.25, strategy=Betweenness : mean adoption=1.0000
+    q=0.25, strategy=Community   : mean adoption=1.0000
+    q=0.30, strategy=Random      : mean adoption=0.8892
+    q=0.30, strategy=Degree      : mean adoption=1.0000
+    q=0.30, strategy=Betweenness : mean adoption=1.0000
+    q=0.30, strategy=Community   : mean adoption=1.0000
+    q=0.35, strategy=Random      : mean adoption=0.1477
+    q=0.35, strategy=Degree      : mean adoption=1.0000
+    q=0.35, strategy=Betweenness : mean adoption=1.0000
+    q=0.35, strategy=Community   : mean adoption=1.0000
+    q=0.40, strategy=Random      : mean adoption=0.1404
+    q=0.40, strategy=Degree      : mean adoption=1.0000
+    q=0.40, strategy=Betweenness : mean adoption=1.0000
+    q=0.40, strategy=Community   : mean adoption=1.0000
+    q=0.45, strategy=Random      : mean adoption=0.1242
+    q=0.45, strategy=Degree      : mean adoption=1.0000
+    q=0.45, strategy=Betweenness : mean adoption=1.0000
+    q=0.45, strategy=Community   : mean adoption=0.4700
+    q=0.50, strategy=Random      : mean adoption=0.1242
+    q=0.50, strategy=Degree      : mean adoption=1.0000
+    q=0.50, strategy=Betweenness : mean adoption=1.0000
+    q=0.50, strategy=Community   : mean adoption=0.4700
+
+  [Exp1] Graph: SBM
+    q=0.10, strategy=Random      : mean adoption=0.9951
+    q=0.10, strategy=Degree      : mean adoption=0.9950
+    q=0.10, strategy=Betweenness : mean adoption=0.9950
+    q=0.10, strategy=Community   : mean adoption=0.9950
+    q=0.15, strategy=Random      : mean adoption=0.9951
+    q=0.15, strategy=Degree      : mean adoption=0.9950
+    q=0.15, strategy=Betweenness : mean adoption=0.9950
+    q=0.15, strategy=Community   : mean adoption=0.9950
+    q=0.20, strategy=Random      : mean adoption=0.9951
+    q=0.20, strategy=Degree      : mean adoption=0.9950
+    q=0.20, strategy=Betweenness : mean adoption=0.9950
+    q=0.20, strategy=Community   : mean adoption=0.9950
+    q=0.25, strategy=Random      : mean adoption=0.9877
+    q=0.25, strategy=Degree      : mean adoption=0.9950
+    q=0.25, strategy=Betweenness : mean adoption=0.9950
+    q=0.25, strategy=Community   : mean adoption=0.9950
+    q=0.30, strategy=Random      : mean adoption=0.8980
+    q=0.30, strategy=Degree      : mean adoption=0.9950
+    q=0.30, strategy=Betweenness : mean adoption=0.6500
+    q=0.30, strategy=Community   : mean adoption=0.6200
+    q=0.35, strategy=Random      : mean adoption=0.3530
+    q=0.35, strategy=Degree      : mean adoption=0.9950
+    q=0.35, strategy=Betweenness : mean adoption=0.6350
+    q=0.35, strategy=Community   : mean adoption=0.4200
+    q=0.40, strategy=Random      : mean adoption=0.2158
+    q=0.40, strategy=Degree      : mean adoption=0.3350
+    q=0.40, strategy=Betweenness : mean adoption=0.1850
+    q=0.40, strategy=Community   : mean adoption=0.4200
+    q=0.45, strategy=Random      : mean adoption=0.1260
+    q=0.45, strategy=Degree      : mean adoption=0.3000
+    q=0.45, strategy=Betweenness : mean adoption=0.1350
+    q=0.45, strategy=Community   : mean adoption=0.4200
+    q=0.50, strategy=Random      : mean adoption=0.1253
+    q=0.50, strategy=Degree      : mean adoption=0.3000
+    q=0.50, strategy=Betweenness : mean adoption=0.1350
+    q=0.50, strategy=Community   : mean adoption=0.4200
+  Saved figure: results/figures/exp1_synthetic_seeding.png
+  Saved figure: results/figures/exp1_heatmap.png
+  Saved table: results/tables/exp1_synthetic.csv
+
+[4] Experiment 2 — Facebook  q = [np.float64(0.05), np.float64(0.1), np.float64(0.15), np.float64(0.2), np.float64(0.25), np.float64(0.3)]
+
+  [Exp2] Graph: Facebook
+    q=0.05, strategy=Random      : mean adoption=1.0000
+    q=0.05, strategy=Degree      : mean adoption=1.0000
+    q=0.05, strategy=Betweenness : mean adoption=1.0000
+    q=0.05, strategy=Community   : mean adoption=1.0000
+    q=0.10, strategy=Random      : mean adoption=1.0000
+    q=0.10, strategy=Degree      : mean adoption=1.0000
+    q=0.10, strategy=Betweenness : mean adoption=1.0000
+    q=0.10, strategy=Community   : mean adoption=1.0000
+    q=0.15, strategy=Random      : mean adoption=0.9940
+    q=0.15, strategy=Degree      : mean adoption=0.9221
+    q=0.15, strategy=Betweenness : mean adoption=1.0000
+    q=0.15, strategy=Community   : mean adoption=0.9221
+    q=0.20, strategy=Random      : mean adoption=0.9673
+    q=0.20, strategy=Degree      : mean adoption=0.8429
+    q=0.20, strategy=Betweenness : mean adoption=0.9221
+    q=0.20, strategy=Community   : mean adoption=0.7500
+    q=0.25, strategy=Random      : mean adoption=0.8273
+    q=0.25, strategy=Degree      : mean adoption=0.6899
+    q=0.25, strategy=Betweenness : mean adoption=0.8880
+    q=0.25, strategy=Community   : mean adoption=0.6202
+    q=0.30, strategy=Random      : mean adoption=0.5793
+    q=0.30, strategy=Degree      : mean adoption=0.5410
+    q=0.30, strategy=Betweenness : mean adoption=0.7814
+    q=0.30, strategy=Community   : mean adoption=0.5219
+  Saved figure: results/figures/exp2_facebook_seeding.png
+  Saved figure: results/figures/exp2_heatmap.png
+  Saved table: results/tables/exp2_facebook.csv
+
+[5] Experiment 3 — Bridge Phase Transition  q = [np.float64(0.1), np.float64(0.2), np.float64(0.3), np.float64(0.4), np.float64(0.5)]
+
+  [Exp3] SBM Bridge Phase Transition
+    q = 0.10
+    q = 0.20
+    q = 0.30
+    q = 0.40
+    q = 0.50
+  Saved figure: results/figures/exp3_bridge_transition.png
+
+  Theoretical vs Empirical bridge threshold (d_bar=6, n_c=100):
+      q     p*_theory    p*_empirical
+   0.10        0.0060          0.0005
+   0.20        0.0120          0.0005
+   0.30        0.0180          0.0020
+   0.40        0.0240          0.0065
+   0.50        0.0300          0.0120
+  Saved: results/tables/exp3_bridge_thresholds.csv
+  Saved: results/tables/exp3_bridge.csv
+
+[6] Experiment 4 — Email EU Core  q = [np.float64(0.05), np.float64(0.1), np.float64(0.15), np.float64(0.2), np.float64(0.25), np.float64(0.3)]
+
+  [Exp4] Email EU Core Department Crossing
+    q=0.05: mean cross-dept adoption = 0.9501
+    q=0.10: mean cross-dept adoption = 0.8507
+    q=0.15: mean cross-dept adoption = 0.4057
+    q=0.20: mean cross-dept adoption = 0.2800
+    q=0.25: mean cross-dept adoption = 0.0917
+    q=0.30: mean cross-dept adoption = 0.0323
+  Saved figure: results/figures/exp4_email.png
+
+[7] Experiment 5 — Cluster Theorem  q = [0.2, 0.3, 0.4]
+
+  [Exp5] Cluster Theorem Verification across q = [0.2, 0.3, 0.4]
+    q=0.20: 257 failures, theorem holds in 180 (70.0%), mean B-node ratio = 0.7004
+    q=0.30: 300 failures, theorem holds in 268 (89.3%), mean B-node ratio = 0.8933
+    q=0.40: 370 failures, theorem holds in 370 (100.0%), mean B-node ratio = 1.0000
+  Saved figure: results/figures/exp5_cluster_theorem.png
+  Saved figure: results/figures/exp5_hold_rate.png
+
+[8] Experiment 6 — Seed Efficiency  q = [0.2, 0.3, 0.4]
+
+  [Exp6] Seed Efficiency across q = [0.2, 0.3, 0.4]
+  Saved figure: results/figures/exp6_efficiency_Watts-Strogatz.png
+  Saved figure: results/figures/exp6_efficiency_Facebook.png
+
+======================================================================
+  RESULTS SUMMARY
+======================================================================
+
+--- RQ1: Hub Seeding vs Community Seeding (crossover q) ---
+  Erdos-Renyi: Community >= Degree first at q = 0.1
+  Watts-Strogatz: Community >= Degree first at q = 0.1
+  Barabasi-Albert: Community >= Degree first at q = 0.1
+  SBM: Community >= Degree first at q = 0.1
+
+--- RQ2: Bridge Phase Transition ---
+  q=0.10: theory p*=0.0060, empirical 50%-crossing ~ 0.0005
+  q=0.20: theory p*=0.0120, empirical 50%-crossing ~ 0.0005
+  q=0.30: theory p*=0.0180, empirical 50%-crossing ~ 0.0020
+  q=0.40: theory p*=0.0240, empirical 50%-crossing ~ 0.0065
+  q=0.50: theory p*=0.0300, empirical 50%-crossing ~ 0.0120
+
+--- Cluster Theorem hold rates ---
+  q=0.20: 70.0% of 257 failures satisfy theorem
+  q=0.30: 89.3% of 300 failures satisfy theorem
+  q=0.40: 100.0% of 370 failures satisfy theorem
+
+All done. Results in ./results/
